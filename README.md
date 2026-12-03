@@ -58,7 +58,7 @@ Quick Pay hooks power-button shortcut handlers inside `system_server` (`android`
 - **Xiaomi 17T (Global)** — HyperOS `OS3.0.309.0.WPTMIXM`
 
 ## Installation & Setup
-1. Download the unified APK (`QuickPay-v1.1.apk` / `app-release.apk`) from [**GitHub Releases**](https://github.com/MrSamAgm/QuickWallet/releases/tag/v1.1) or [**LSPosed Repo Releases**](https:/github.com/Xposed-Modules-Repo/io.github.mrsamagm.quickwallet/releases/tag/2-1.1
+1. Download the unified APK (`QuickPay-v1.1.apk` / `app-release.apk`) from [**GitHub Releases**](https://github.com/MrSamAgm/QuickWallet/releases/) or [**LSPosed Repo Releases**](https:/github.com/Xposed-Modules-Repo/io.github.mrsamagm.quickwallet/releases/)
 2. Install the APK.
 3. Open **LSPosed Manager** -> **Modules** -> enable **Quick Pay** and make sure **System Framework (`android`)** is selected in the scope.
 4. **Reboot your device.**
@@ -107,7 +107,7 @@ LSPosed-модуль со встроенным графическим интер
 - **Xiaomi 17T (Global)** — HyperOS `OS3.0.309.0.WPTMIXM`
 
 ### Установка и настройка:
-1. Скачайте единый APK во вкладке [**GitHub Releases**](https://github.com/MrSamAgm/QuickWallet/releases/tag/v1.1) или [**LSPosed Repo Releases**](https://github.com).
+1. Скачайте единый APK во вкладке [**GitHub Releases**](https://github.com/MrSamAgm/QuickWallet/releases/) или [**LSPosed Repo Releases**]([https://github.com/Xposed-Modules-Repo/io.github.mrsamagm.quickwallet/releases/).
 2. Установите APK, откройте **LSPosed Manager** -> **Модули**, активируйте **Quick Pay** и убедитесь, что в области действия отмечена **Система Android (`android`)**.
 3. **Перезагрузите смартфон.**
 4. Нажмите на иконку **Настроек (шестерёнку)** напротив модуля **Quick Pay** в **LSPosed Manager**, выберите нужную Activity или ярлык оплаты и настройте параметры под себя. *(После смены цели оплаты или переключения активности модуля рекомендуется перезагрузить устройство, чтобы все изменения точно вступили в силу).*
